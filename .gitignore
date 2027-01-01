@@ -1,0 +1,27 @@
+# Runtime state of the bridge: never commit jobs, sessions, inbox/outbox, logs or keys
+state/
+inbox/
+outbox/
+logs/
+*.log
+
+# Local secrets / env
+.env
+.env.*
+*.token
+*.key
+bearer-token.txt
+files-key.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
